@@ -100,7 +100,7 @@ The main objective of this project is to establish a professional online presenc
 ## 📬 Connect With Me
 
 - **GitHub:** https://github.com/dhanush0780
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:**  https://www.linkedin.com/in/dhanush-t-595693361/
 - **Portfolio:** https://myportfolioo-ecru.vercel.app/
 
 ---
