@@ -1,20 +1,110 @@
-# React + Vite
+# 🚀 Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio! This website showcases my journey as a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**, along with my technical skills, projects, and development experience.
 
-Currently, two official plugins are available:
+🌐 **Live Website:** https://myportfolioo-ecru.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 👨‍💻 About Me
 
-## React Compiler
+Hi, I'm **Dhanush T**, a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, and Full-Stack Development.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+I enjoy building practical applications, exploring emerging technologies, and developing solutions that solve real-world problems.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+This portfolio serves as a central platform to showcase my work, technical expertise, and continuous learning journey.
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Portfolio_
+- **Personal Introduction:** Overview of my background and interests.
+- **Skills Showcase:** Highlights my technical skills and technologies.
+- **Projects Section:** Displays my development projects and practical work.
+- **Responsive Design:** Designed to work across different screen sizes.
+- **Contact Information:** Makes it easier to connect and collaborate.
+- **Modern UI:** Clean and user-friendly interface.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development and build tooling |
+| JavaScript | Application functionality |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layouts |
+| React Router | Client-side navigation |
+| Vercel | Deployment and hosting |
+
+## 📂 Project Structure
+
+```text
+Portfolio_/
+│
+├── public/
+│   └── Static assets
+│
+├── src/
+│   └── Application source code
+│
+├── index.html
+├── package.json
+├── vite.config.js
+├── eslint.config.js
+└── README.md
+```
+
+## ⚙️ Getting Started
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/dhanush0780/Portfolio_.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Portfolio_
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open in browser**
+
+Visit the local URL provided by Vite, usually:
+
+```text
+http://localhost:5173/
+```
+
+## 🚀 Deployment
+
+The portfolio is deployed using **Vercel**.
+
+Live Link: https://myportfolioo-ecru.vercel.app/
+
+## 🎯 Objective
+
+The main objective of this project is to establish a professional online presence, showcase my technical capabilities, document my development journey, and connect with like-minded developers and potential opportunities.
+
+## 📬 Connect With Me
+
+- **GitHub:** https://github.com/dhanush0780
+- **LinkedIn:** [Add your LinkedIn profile URL]
+- **Portfolio:** https://myportfolioo-ecru.vercel.app/
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
+
+**Built with ❤️ by Dhanush T**
